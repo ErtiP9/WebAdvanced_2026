@@ -1,0 +1,23 @@
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 0;
+}
+li {
+  margin: 0 20px;
+}
+a {
+ color:white;
+ text-decoration: none;
+ font-size:16px;
+ padding: 10px 20px;
+}
+
+.aboutrobrun2 {
+    font-style: oblique;
+    font-size: 40px;
+    background-color: rgb(22, 21, 21);
+    color: white;
+}

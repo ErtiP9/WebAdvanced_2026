@@ -1,0 +1,47 @@
+.Logo {
+    width: 1640px;
+    height: 820px;
+}
+
+nav p {
+    margin: 20px;
+}
+
+.aboutrobrun {
+    font-style: oblique;
+    font-size: 100px;
+    background-color: #333;
+    color: white;
+}
+
+
+
+footer{
+    background-color: #333;
+    height: 50px;
+    margin: -40px 0 0 0;
+}
+
+footer p {
+    padding: 13px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 0;
+}
+li {
+  margin: 0 20px;
+}
+a {
+ color:white;
+ text-decoration: none;
+ font-size:16px;
+ padding: 10px 20px;
+}
