@@ -21,3 +21,69 @@ a {
     background-color: rgb(22, 21, 21);
     color: white;
 }
+
+.robing {
+width: 700px;
+height: 350px;
+}
+
+.robbing li {
+color: white;
+font-size: 20px;
+}
+
+.how {
+  font-size: 50px;
+}
+
+.paragraph {
+  font-size: 30px;
+}
+
+.sellingthings {
+  font-size: 30px;
+}
+
+.selling {
+width: 700px;
+height: 350px;
+}
+
+.sellingthings2 {
+color: white;
+font-size: 20px;
+}
+
+.howsellingworks {
+  font-size: 50px;
+}
+
+.relation {
+  font-size: 25px;
+}
+
+.relation2 {
+  font-size: 25px;
+}
+
+.how2 {
+  font-size: 50px;
+}
+
+.join {
+  font-size: 45px;
+}
+
+.policelogo {
+  width: 700px;
+  height: 350px;
+}
+
+.police2 li {
+color: white;
+font-size: 20px;
+}
+
+.equipment {
+  font-size: 25px;
+}
