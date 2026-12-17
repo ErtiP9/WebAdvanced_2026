@@ -1,0 +1,143 @@
+
+body {
+    background-color: #333;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #222;
+    padding: 10px 0;
+}
+
+li {
+    margin: 0 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 20px;
+}
+
+.clanstitle {
+    font-size: 50px;
+    color: white;
+    text-align: center;
+}
+
+.clansparagraph {
+    font-size: 25px;
+    color: white;
+    text-align: center;
+}
+
+.clans {
+    text-align: center;
+}
+
+.clan-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 40px;
+}
+
+.clan-card {
+    background-color: #222;
+    width: 250px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    border: 2px solid white;
+}
+
+.clan-icon {
+    font-size: 50px;
+}
+
+.clan-card h3 {
+    font-size: 25px;
+    color: white;
+}
+
+.clan-card p {
+    font-size: 18px;
+    color: white;
+}
+
+.clan-info {
+    font-size: 16px;
+    color: white;
+    margin: 20px 0;
+}
+
+.join-btn {
+    display: inline-block;
+    background-color: #444;
+    color: white;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: 1px solid white;
+}
+
+.join-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.create {
+    text-align: center;
+    margin-top: 60px;
+    padding: 30px;
+    background-color: #222;
+}
+
+.create h2 {
+    font-size: 35px;
+    color: white;
+}
+
+.create p {
+    font-size: 20px;
+    color: white;
+}
+
+.create-btn {
+    display: inline-block;
+    font-size: 20px;
+    color: white;
+    background-color: #444;
+    padding: 12px 25px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.clanimage {
+    width: 200px;
+    height: 200px;
+}
+
+@media (max-width: 700px) {
+    .clan-container {
+        flex-direction: column;
+    }
+
+    ul {
+        flex-wrap: wrap;
+    }
+
+    .clanstitle {
+        font-size: 35px;
+    }
+}

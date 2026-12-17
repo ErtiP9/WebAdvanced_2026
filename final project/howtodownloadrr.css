@@ -1,0 +1,154 @@
+
+body {
+    background-color: #333;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #222;
+    padding: 10px 0;
+}
+
+li {
+    margin: 0 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 20px;
+}
+
+.downloadtitle {
+    font-size: 50px;
+    color: white;
+    text-align: center;
+}
+
+.downloadparagraph {
+    font-size: 25px;
+    color: white;
+    margin: 30px;
+    text-align: center;
+}
+
+.howtodownload {
+    font-size: 40px;
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.downloadsteps {
+    background-color: #222;
+    padding: 30px;
+    margin: 30px;
+}
+
+.downloadsteps h2 {
+    font-size: 28px;
+    color: white;
+}
+
+.downloadsteps p {
+    font-size: 20px;
+    color: white;
+    line-height: 1.5;
+}
+
+.downloadsteps a {
+    display: inline-block;
+    background-color: #444;
+    color: white;
+    font-size: 18px;
+    padding: 12px 25px;
+    margin: 15px 0;
+}
+
+.downloadsteps a:hover {
+    background-color: white;
+    color: black;
+}
+
+.requirements {
+    background-color: #222;
+    padding: 30px;
+    margin: 30px;
+}
+
+.requirements h2 {
+    font-size: 30px;
+    color: white;
+}
+
+.requirementslist {
+    display: block;
+    background-color: #222;
+}
+
+.requirementslist li {
+    color: white;
+    font-size: 20px;
+    margin: 15px;
+}
+
+.steamlink {
+    text-align: center;
+    background-color: #222;
+    padding: 40px;
+    margin: 30px;
+}
+
+.steamlink h2 {
+    font-size: 35px;
+    color: white;
+}
+
+.steamlink p {
+    font-size: 22px;
+    color: white;
+}
+
+.steamlink a {
+    display: inline-block;
+    background-color: #444;
+    color: white;
+    font-size: 22px;
+    padding: 15px 30px;
+    margin-top: 20px;
+    border: 2px solid white;
+}
+
+.steamlink a:hover {
+    background-color: white;
+    color: black;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    .downloadtitle {
+        font-size: 35px;
+    }
+
+    .downloadparagraph {
+        font-size: 20px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+    }
+
+    .downloadsteps {
+        margin: 15px;
+    }
+}

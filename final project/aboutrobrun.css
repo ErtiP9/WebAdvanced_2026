@@ -18,7 +18,6 @@ a {
 .aboutrobrun2 {
     font-style: oblique;
     font-size: 40px;
-    background-color: rgb(22, 21, 21);
     color: white;
 }
 
@@ -34,14 +33,17 @@ font-size: 20px;
 
 .how {
   font-size: 50px;
+  color: white;
 }
 
 .paragraph {
   font-size: 30px;
+  color: white;
 }
 
 .sellingthings {
   font-size: 30px;
+  color: white;
 }
 
 .selling {
@@ -56,22 +58,27 @@ font-size: 20px;
 
 .howsellingworks {
   font-size: 50px;
+  color: white;
 }
 
 .relation {
   font-size: 25px;
+  color: white;
 }
 
 .relation2 {
   font-size: 25px;
+  color: white;
 }
 
 .how2 {
   font-size: 50px;
+  color: white;
 }
 
 .join {
   font-size: 45px;
+  color: white;
 }
 
 .policelogo {
@@ -86,4 +93,25 @@ font-size: 20px;
 
 .equipment {
   font-size: 25px;
+  color: white;
+}
+
+body {
+  background-color: #333;
+}
+
+#firsth1 {
+  color: white;
+}
+
+#secondh1 {
+  color: white;
+}
+
+#firstp {
+  color: white;
+}
+
+#thirdh1 {
+  color: white;
 }
